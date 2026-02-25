@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+<users>
+    <user>
+        <id>1</id>
+        <name>Ravi Kumar</name>
+        <role>Student</role>
+        <department>Computer Science</department>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>Anita Sharma</name>
+        <role>Faculty</role>
+        <department>Mathematics</department>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>Rahul Singh</name>
+        <role>Student</role>
+        <department>Physics</department>
+    </user>
+
+    <user>
+        <id>4</id>
+        <name>Priya Verma</name>
+        <role>Faculty</role>
+        <department>Chemistry</department>
+    </user>
+
+    <user>
+        <id>5</id>
+        <name>Arjun Patel</name>
+        <role>Student</role>
+        <department>Biology</department>
+    </user>
+
+    <user>
+        <id>6</id>
+        <name>Sneha Reddy</name>
+        <role>Student</role>
+        <department>English</department>
+    </user>
+
+    <user>
+        <id>7</id>
+        <name>Karan Mehta</name>
+        <role>Faculty</role>
+        <department>Economics</department>
+    </user>
+
+    <user>
+        <id>8</id>
+        <name>Neha Gupta</name>
+        <role>Student</role>
+        <department>History</department>
+    </user>
+
+    <user>
+        <id>9</id>
+        <name>Vikram Joshi</name>
+        <role>Faculty</role>
+        <department>Engineering</department>
+    </user>
+    <user>
+        <id>10</id>
+        <name>Pooja Nair</name>
+        <role>Student</role>
+        <department>Psychology</department>
+    </user>
+</users>
